@@ -25,7 +25,7 @@ LIMITERS: REMOVED
 
 > *"You're late. I was already winning."*
 
-**🟥 LUCA, 25 — 🇮🇹**
+**🟥 LUCA, 26 — 🇮🇹**
 
 ⚙️ Code that bites  
 🎨 Visuals with attitude  
